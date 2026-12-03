@@ -137,23 +137,6 @@ h1 {
 
 .action:last-child .action-icon { background: #d4e5fc; }
 
-.promo {
-  position: relative;
-  display: block;
-  min-height: 66px;
-  border: 0;
-  padding: 0;
-  background: transparent;
-}
-
-.promo img {
-  position: absolute;
-  top: -53%;
-  left: -4.4%;
-  width: 109.7%;
-  height: 200%;
-  pointer-events: none;
-}
 
 .catalog {
   padding: 24px clamp(16px, 5vw, 36px);
